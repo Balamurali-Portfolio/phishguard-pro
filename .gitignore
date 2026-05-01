@@ -1,0 +1,17 @@
+# Python Environment
+backend/venv/
+backend/__pycache__/
+
+# ML Models (Large files)
+backend/models/
+
+# Secrets and Tokens
+backend/token.json
+backend/credentials.json
+
+# Local Databases
+backend/phishguard.db
+
+# Frontend dependencies and builds
+frontend/node_modules/
+frontend/dist/
